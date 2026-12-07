@@ -604,3 +604,136 @@ Thử nhẩm chi phí 1 tháng tự nuôi sâu từ **Combo 2 hũ 35g**:
 Bạn đang nuôi 30 con gà và muốn bắt đầu ngay lứa đầu tiên? **Combo 2 hũ 35g giá 130.000đ (miễn phí ship toàn quốc)** là lựa chọn vừa vặn nhất — [đặt trực tiếp tại đây](/dat-hang) hoặc [nhắn tin cho trại](/lien-he) để được hướng dẫn lịch ấp gối đầu phù hợp nhất với đàn gà nhà bạn!`,
   },
 ];
+
+// Đợt bài bổ sung 3: nuôi sâu bằng hoa quả chua (cam, bưởi, nhiều axit) & nuôi sâu bằng phân chuồng an toàn sinh học
+export const GUIDE_SEED_POSTS_V6 = [
+  {
+    slug: 'sau-canxi-co-nuoi-duoc-bang-hoa-qua-chua-cam-buoi-nhieu-axit-khong',
+    category: 'nuoi-sau',
+    title: 'Sâu canxi có nuôi được bằng hoa quả chua như cam, bưởi, dứa (nhiều axit) không?',
+    cover: '/img/hoa-qua-chua-cam-buoi-nuoi-sau.jpg',
+    summary: 'Sâu canxi có ăn được cam, bưởi, chanh, dứa hỏng không? Giải thích tác hại của tinh dầu vỏ cam chanh & độ pH axit, kèm 4 bước sơ chế phối trộn an toàn giúp tận dụng hoa quả dạt không làm hỏng khay.',
+    body: `Ở các vùng trồng cây ăn trái hoặc gần chợ đầu mối, **cam rụng, bưởi dạt, dứa chín nẫu, chanh hỏng** là nguồn phụ phẩm cực kỳ sẵn và gần như miễn phí. Rất nhiều bà con thắc mắc: **sâu canxi có ăn được các loại hoa quả chua nhiều axit này không, đổ trực tiếp vào khay có làm sâu chết không?**
+
+Câu trả lời là: **CÓ THỂ TẬN DỤNG ĐƯỢC, NHƯNG KHÔNG ĐƯỢC CHO ĂN 100% NGUYÊN CHẤT VÀ PHẢI XỬ LÝ VỎ TINH DẦU TRƯỚC!** Nếu hiểu rõ hai yếu tố **tinh dầu vỏ** và **độ axit + nước**, bạn hoàn toàn có thể biến hoa quả dạt thành nguồn thức ăn tiết kiệm cho đàn sâu.
+
+## 1. Vì sao cam, bưởi, chanh đổ trực tiếp dễ làm sâu bỏ ăn, bò trốn?
+Sâu canxi ăn tạp và chịu được môi trường rộng hơn nhiều loài ấu trùng khác, nhưng hoa quả họ cam chanh (citrus) có **3 đặc điểm bất lợi** nếu cho ăn sai cách:
+
+1. **Tinh dầu trong VỎ (đặc biệt là *D-limonene*):** Lớp vỏ xanh/vàng của cam, bưởi, quýt, chanh chứa rất nhiều tinh dầu — vốn là **chất xua đuổi và diệt côn trùng tự nhiên**. Nếu băm cả vỏ tươi đổ vào khay, sâu lập tức khó chịu, bỏ ăn, bò dạt lên thành khay, thậm chí chết hàng loạt (đặc biệt là sâu non dưới 7 ngày tuổi).
+2. **Độ chua cao (pH thấp 2,5 – 4,0):** Sâu canxi phát triển tốt nhất trong môi trường có độ pH khoảng **6,0 – 8,0**. Khi đổ quá nhiều hoa quả chua (chanh, dứa chua, cam chua, khế), độ pH khay tụt mạnh, hỗn hợp nhanh **lên men giấm / lên men rượu chua gắt**, làm sâu chậm lớn rõ rệt.
+3. **Quá nhiều nước và ít đạm:** Hoa quả chứa tới **80–90% nước** nhưng rất ít protein. Đổ nhiều quả mọng khiến đáy khay nhão bùn, đọng nước gây ngạt oxy và bốc mùi chua nồng; hơn nữa sâu chỉ ăn quả mà thiếu đạm sẽ **nhỏ con, gầy và tốn thời gian nuôi dài hơn bình thường**.
+
+![Nếu đổ trực tiếp nhiều hoa quả ướt chua hoặc vỏ cam chanh tươi, khay nhanh nhão bùn và sâu sẽ bò dạt lên thành khay để trốn](/img/sau-bo-len-thanh-khay.jpg)
+
+## 2. Phân loại các loại hoa quả theo mức độ an toàn cho sâu canxi
+Không phải quả nào cũng giống nhau. Bạn hãy tra nhanh bảng sau trước khi phối trộn:
+
+| Nhóm hoa quả | Ví dụ cụ thể | Mức độ phù hợp | Tỷ lệ gợi ý trong khẩu phần |
+|---|---|---|---|
+| **Nhóm rất tốt (ngọt, ít axit)** | Chuối chín, đu đủ, mít, xoài chín, thanh long, bí đỏ, dưa hấu *(nhớ hút nước)* | Rất an toàn, sâu ăn cực nhanh | **30 – 50%** (trộn thêm cám/bã đậu) |
+| **Nhóm chua vừa** | Cam ngọt, quýt, bưởi, dứa (thơm), cà chua chín, ổi chín, táo | **Dùng được khi đã gọt vỏ & trộn đệm khô** | **Tối đa 15 – 25%** khẩu phần |
+| **Nhóm rất chua / nhiều tinh dầu** | Chanh tươi, quất (tắc), khế chua, **vỏ cam/bưởi/chanh tươi**, bã giấm | **Không nên cho trực tiếp** vào khay sâu | Chỉ dùng sau khi **ủ hoai 3–5 ngày** bay hết tinh dầu, tỷ lệ < 10% |
+
+## 3. Quy trình 4 bước dùng hoa quả chua nuôi sâu an toàn, không mùi
+Nếu nhà bạn sẵn cam rụng, bưởi dạt hay dứa thừa, hãy làm đúng 4 bước sau:
+
+### Bước 1: Chỉ cho sâu đã lớn ăn (từ ngày thứ 8 – 10 trở đi)
+- Tuyệt đối **không dùng hoa quả chua để ấp trứng hay cho sâu non 1–7 ngày tuổi ăn**.
+- Tuần đầu vẫn giữ nguyên công thức chuẩn bằng **cám gạo ẩm hoặc bã đậu mịn** để đàn sâu non khỏe mạnh, cứng cáp trước.
+
+### Bước 2: Gọt bỏ vỏ cam/bưởi/chanh tươi và chắt bớt nước
+- Với cam, bưởi, quýt: **tách bỏ lớp vỏ ngoài có tinh dầu**, chỉ lấy phần ruột/múi (cùi trắng bưởi không có tinh dầu xanh vẫn dùng được nếu băm nhỏ).
+- Băm nhỏ phần ruột quả, để ráo trên rổ vài phút cho chảy bớt nước ép chua dư thừa.
+- *Nếu bạn có quá nhiều vỏ cam bưởi muốn xử lý làm phân:* hãy đem **phơi nắng 2–3 ngày hoặc ủ riêng với chế phẩm vi sinh (EM/Trichoderma) trong 5–7 ngày** cho bay sạch tinh dầu rồi mới trộn ít một vào khay sâu lớn hoặc ủ phân compost riêng.
+
+### Bước 3: Phối trộn theo tỷ lệ "20 chua – 80 đệm đạm khô"
+Đây là bước quyết định khay có sạch và sâu có béo hay không:
+- Trộn **tối đa 20–25% ruột hoa quả chua băm nhỏ** với **75–80% nguyên liệu khô và giàu đạm** như **bã đậu tươi, cám gạo khô, cám ngô, bã bia hoặc cơm thừa**.
+- **Mẹo trung hòa axit tự nhiên:** Rắc thêm một nhúm nhỏ **bột vỏ trứng nghiền mịn hoặc bột đá vôi (CaCO₃, khoảng 0,5–1% khối lượng thức ăn)** vào hỗn hợp. Cách này vừa giúp **nâng pH bớt chua**, vừa bổ sung thêm canxi cho đàn sâu!
+
+![Trộn phần ruột cam, dứa băm nhỏ (đã bỏ vỏ tinh dầu) với nhiều bã đậu và cám khô để hút nước, trung hòa axit và bổ sung đạm](/img/so-che-hoa-qua-chua-tron-cam.jpg)
+
+### Bước 4: Kiểm tra độ ẩm chuẩn và quan sát sau 2–3 giờ
+- Bóp thử một nắm hỗn hợp trong lòng bàn tay: phải **tơi ẩm và không chảy nước qua kẽ tay** (xem thêm cách kiểm tra độ ẩm chuẩn trong bài [Tại sao sâu bò lên thành khay](/blog/tai-sao-nuoi-sau-canxi-cu-bo-len-thanh-khay-ra-ngoai)).
+- Rải một lớp mỏng 2–3 cm lên mặt khay cho sâu lớn ăn. Sau 2–3 giờ quay lại kiểm tra:
+  - Nếu sâu chui rúc xuống ăn êm ru → **tỷ lệ đã chuẩn**, tiếp tục duy trì.
+  - Nếu thấy sâu tản ra góc hoặc bắt đầu leo thành khay → **vẫn còn quá chua hoặc quá ướt**, lập tức rắc thêm cám gạo khô / bã đậu trộn đều để pha loãng ngay.
+
+![Khi phối trộn đúng tỷ lệ 20% trái cây – 80% bã đậu & cám khô, đàn sâu lớn ăn rất đều, khay sạch ráo và không bị bò trốn](/img/sau-canxi-an-trai-cay-phoi-tron.jpg)
+
+## Tóm tắt nhanh cần nhớ
+- **Ruột cam, bưởi, dứa:** Dùng được ở mức **15–25%** cho sâu lớn (> 8 ngày tuổi), trộn kỹ với bã đậu/cám gạo để hút nước và bù đạm.
+- **Vỏ cam, bưởi, chanh tươi:** **Không cho trực tiếp** vì tinh dầu *D-limonene* làm sâu bỏ chạy hoặc chết.
+- **Mẹo hay:** Thêm chút bột vỏ trứng hoặc vôi bột nhẹ giúp trung hòa axit hiệu quả.
+
+Bạn đang tận dụng nguồn phụ phẩm trái cây quanh vườn và muốn nuôi thử mẻ sâu đầu tiên? Xem [hướng dẫn tính lượng thức ăn chuẩn](/blog/cach-tinh-so-luong-thuc-an-can-thiet-de-nuoi-sau-canxi) hoặc [đặt combo 2 hũ trứng 35g miễn phí ship](/dat-hang) để trại đồng hành hướng dẫn chi tiết theo đúng nguyên liệu nhà bạn đang có!`,
+  },
+  {
+    slug: 'sau-canxi-co-nuoi-duoc-bang-phan-ga-phan-heo-phan-bo-khong',
+    category: 'nong-nghiep',
+    title: 'Sâu canxi có nuôi được bằng phân gà, phân heo, phân bò không? Hướng dẫn an toàn sinh học',
+    cover: '/img/nuoi-sau-bang-phan-chuong-tuan-hoan.jpg',
+    summary: 'Ruồi lính đen xử lý phân gà, phân heo, phân bò cực mạnh giúp khử mùi chuồng trại và tạo sinh khối giàu đạm. So sánh hiệu quả từng loại phân và 5 nguyên tắc an toàn sinh học bắt buộc khi nuôi.',
+    body: `Một trong những lý do khiến **ruồi lính đen (sâu canxi)** được các tổ chức nông nghiệp lớn như **FAO** khuyến khích nhân rộng trên toàn thế giới chính là khả năng **xử lý phân gia súc, gia cầm cực kỳ ấn tượng**.
+
+Vậy câu trả lời ngắn gọn là: **CÓ — sâu canxi hoàn toàn nuôi được bằng phân gà, phân heo, phân bò!** Tuy nhiên, **mỗi loại phân cho năng suất sâu rất khác nhau**, và nếu bạn dùng đàn sâu đó để cho vật nuôi ăn lại thì **bắt buộc phải tuân thủ 5 nguyên tắc an toàn sinh học** dưới đây.
+
+## 1. So sánh hiệu quả khi nuôi sâu bằng phân gà, phân heo và phân bò
+Không phải loại phân nào cũng giúp sâu béo nhanh như nhau, vì lượng dinh dưỡng còn sót lại trong phân của động vật ăn hạt/cám khác hẳn động vật ăn cỏ:
+
+| Loại phân | Mức dinh dưỡng cho sâu | Thời gian nuôi & kích cỡ sâu | Cách xử lý trước khi cho ăn |
+|---|---|---|---|
+| **Phân gà, phân vịt** | **Rất cao** *(còn nhiều đạm & tinh bột)* | Lớn nhanh (15–18 ngày), sâu béo mập gần bằng bã đậu | Trộn thêm **20–30% cám khô / mùn cưa / trấu nghiền** hoặc ủ men vi sinh 1–2 ngày để hạ khí khai NH₃ và giảm độ ướt |
+| **Phân heo (lợn)** | **Khá tốt** | Lớn đều (16–20 ngày), sâu đạt cỡ tốt, **giảm mùi hôi cực rõ** | Tách nước tiểu để phân không bị loãng; trộn thêm 15–20% chất độn khô/bã đậu cho tơi ẩm chuẩn |
+| **Phân bò, trâu, dê** | **Thấp hơn** *(chủ yếu là chất xơ cỏ)* | Nếu ăn **100% phân bò thuần**, sâu vẫn sống và xử lý sạch phân nhưng **nhỏ con, gầy và lâu lớn (22–28 ngày)** | Phối trộn **50–60% phân bò + 40–50% bã đậu, cám gạo hoặc rau củ băm** để vừa xử lý phân vừa thu sâu béo |
+
+> **Lợi ích kép cực lớn cho trang trại:** Chỉ sau 2–3 tuần, đàn sâu giúp **giảm 50–70% khối lượng phân tươi**, **khử gần như hết mùi hôi amoniac** và **xua đuổi ruồi nhà** (ấu trùng ruồi lính đen tiết hợp chất tự nhiên cạnh tranh khiến ruồi nhà không dám tới đẻ trứng). Phần bã thải sau khi sàng chính là phân hữu cơ tơi mịn cực tốt cho cây trồng!
+
+![Phối trộn phân chuồng với cám gạo, trấu/mùn cưa và bã đậu giúp giảm mùi khai, cân bằng độ ẩm 65–70% và giúp sâu lớn đều](/img/phoi-tron-phan-voi-cam-ba-dau.jpg)
+
+## 2. Năm nguyên tắc AN TOÀN SINH HỌC bắt buộc khi nuôi sâu bằng phân
+Nếu mục tiêu của bạn chỉ là **xử lý phân thành phân bón hữu cơ** thì rất đơn giản. Nhưng nếu muốn **lấy sâu đó quay lại cho gà, vịt, cá ăn**, bạn nhất định không được bỏ qua 5 nguyên tắc vàng sau:
+
+### Nguyên tắc 1: Tuyệt đối KHÔNG dùng phân từ đàn đang bị dịch bệnh hoặc vừa dùng thuốc
+- Không lấy phân của chuồng đang có dịch (cúm gia cầm, tả heo, tiêu chảy nặng, cầu trùng cấp).
+- **Tránh phân có tồn dư hóa chất:** Nếu chuồng mới phun **thuốc sát trùng mạnh, thuốc diệt ruồi/muỗi hoặc vật nuôi vừa uống thuốc tẩy giun (ivermectin...)**, hãy cách ly không lấy phân trong ít nhất **7–10 ngày** vì thuốc diệt ký sinh trùng sẽ làm chết sạch đàn sâu non!
+
+### Nguyên tắc 2: Áp dụng quy tắc "Nuôi chéo loài" (rất quan trọng!)
+- **Không nên lấy sâu nuôi từ phân gà cho chính đàn gà ăn tươi trực tiếp** để tránh vòng lặp mầm bệnh cùng loài.
+- Cách làm chuẩn của các trang trại tuần hoàn là **cho ăn chéo loài**:
+  - Sâu nuôi từ **phân heo / phân bò** → cho **gà, vịt, cá** ăn.
+  - Sâu nuôi từ **phân gà** → cho **cá ao (cá trê, cá rô phi, cá chép), ếch, lươn** ăn, hoặc xử lý nhiệt kỹ trước khi trộn thức ăn.
+
+### Nguyên tắc 3: KHÔNG dùng phân để ấp trứng và nuôi 5 ngày đầu
+- Khí amoniac (NH₃) và vi sinh trong phân tươi rất dễ làm ngạt trứng và chết sâu non mới nở.
+- **5–6 ngày đầu sau nở**, luôn ấp và nuôi sâu non bằng **cám gạo ẩm hoặc bã đậu sạch**. Khi sâu đã lớn cỡ 4–5 mm, khỏe mạnh (từ ngày thứ 6–7) mới chuyển sang khay phân đã phối trộn.
+
+### Nguyên tắc 4: Bắt buộc "Tẩy ruột 24 giờ bằng cám sạch" trước khi cho ăn
+Đây là bí quyết giúp sâu nuôi từ phân vẫn **trắng sạch, thơm mùi cám và an toàn vượt trội**:
+1. Sàng tách sạch sâu khỏi khay phân (xem [4 cách thu hoạch sâu sạch phân](/blog/cach-thu-hoach-sau-canxi-ca-truong-hop-khay-bi-uot-khong-sang-duoc)).
+2. Thả toàn bộ sâu vừa thu vào một khay khô sạch có rải lớp **cám gạo khô hoặc cám ngô sạch** dày 2–3 cm, để yên trong **12–24 giờ**.
+3. Trong thời gian này, sâu bò trườn qua lớp cám khô sẽ **tự lau sạch hết phân bám ngoài vỏ** và **đẩy toàn bộ phân cũ trong đường ruột ra ngoài**, thay bằng cám sạch!
+
+![Bước tẩy ruột cực quan trọng: thả sâu sau khi thu hoạch vào khay cám gạo/cám ngô sạch 12–24 giờ để sâu sạch vỏ và sạch ruột trước khi cho vật nuôi ăn](/img/lam-sach-sau-truoc-khi-cho-an.jpg)
+
+### Nguyên tắc 5: Chần nhiệt / phơi sấy nếu muốn an toàn tuyệt đối
+- Sau khi tẩy ruột 24 giờ, bạn có thể rửa nhanh sâu qua rổ lưới sạch rồi **chần qua nước sôi 1–2 phút** (để ráo cho ăn hoặc phơi/sấy khô trộn cám).
+- Xử lý nhiệt giúp tiêu diệt hầu hết vi khuẩn đường ruột có hại trong khi vẫn bảo toàn nguồn đạm, axit lauric và canxi quý giá.
+
+![Sàng thu hoạch tách riêng sâu béo và phần phân sâu tơi mịn (frass) để ủ bón cho vườn rau, cây ăn trái](/img/sang-thu-hoach-sau-canxi.jpg)
+
+## 3. Quy trình 5 bước triển khai thực tế tại trang trại gia đình
+1. **Ấp nở & nuôi non (Ngày 1–5):** Ấp trứng trên lớp cám gạo/bã đậu sạch, giữ ấm 27–30°C.
+2. **Chuẩn bị hỗn hợp phân (Ngày 6):** Trộn phân tươi với 20–30% cám khô/mùn cưa/bã đậu (có thể phun thêm chế phẩm vi sinh EM để khử mùi ngay từ đầu), chỉnh độ ẩm bóp tay không rỉ nước.
+3. **Thả sâu xử lý phân (Ngày 6–16):** Rải lớp dày 6–10 cm, cho ăn gối từng lớp mỏng 2–3 cm mỗi ngày. Nhớ giữ mái che mưa nắng và tránh đọng nước.
+4. **Thu hoạch & tẩy ruột (Ngày 16–18):** Sàng tách sâu, thả vào khay cám sạch 12–24 giờ (chần nước sôi nếu muốn an toàn tối đa) rồi cho cá, gia cầm ăn theo quy tắc chéo loài.
+5. **Thu hồi phân hữu cơ (Frass):** Phần phân sau khi sâu ăn qua đã tơi mịn, ít mùi — đem ủ thêm 2–3 tuần là có nguồn phân bón hữu cơ chất lượng cao cho vườn cây.
+
+> Lưu ý: Nếu bạn chỉ nuôi quy mô nhỏ trong sân nhà gần khu dân cư, nên ưu tiên **bã đậu, cám, cơm thừa, rau củ** để khay gần như không có mùi. Phương án **nuôi sâu xử lý phân chuồng** sẽ phát huy hiệu quả kinh tế và bảo vệ môi trường cao nhất ở các **trang trại chăn nuôi, mô hình Vườn – Ao – Chuồng** xa khu nhà ở.
+
+Bạn đang có sẵn trang trại gà, heo, bò muốn thử nghiệm xử lý phân bằng sâu canxi? Bắt đầu gọn nhẹ từ [Combo 2–5 hũ trứng 35g (miễn phí ship toàn quốc)](/dat-hang) hoặc [nhắn tin cho trại](/lien-he) để được tư vấn thiết kế ô nuôi phù hợp!
+
+${SOURCES}`,
+  },
+];
