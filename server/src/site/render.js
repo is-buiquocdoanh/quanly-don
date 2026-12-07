@@ -471,10 +471,10 @@ const sourcesList = () => `<section class="section sources" id="nguon"><div clas
 </div></section>`;
 
 const FARM_PHOTOS = [
-  ['/img/ruoi-linh-den-de-trung.jpg', 'Ruồi lính đen bố mẹ đẻ trứng trên thanh gỗ'],
-  ['/img/thu-trung.jpg', 'Thu trứng tươi mỗi ngày, cân đủ 35g/hũ'],
-  ['/img/ga-tha-vuon.jpg', 'Đàn gà thả vườn khỏe mạnh, lông bóng mượt'],
-  ['/img/vuon-rau-huu-co.jpg', 'Vườn rau sạch xanh tốt nhờ phân sâu hữu cơ'],
+  ['/img/farm-toan-canh-hien-dai.jpg', 'Toàn cảnh trang trại nhà lưới quy mô lớn, xanh sạch'],
+  ['/img/farm-nha-luoi-bo-me.jpg', 'Khu nhà lưới ruồi bố mẹ cao thoáng, hiện đại'],
+  ['/img/farm-phong-thu-trung-qc.jpg', 'Phòng kiểm định & cân đóng hũ chuẩn 35g mỗi ngày'],
+  ['/img/farm-he-thong-moi-truong-tuan-hoan.jpg', 'Khu ủ phân hữu cơ tuần hoàn, không mùi, an toàn môi trường'],
 ];
 
 // ---------------------------------------------------------------- các trang
@@ -701,13 +701,112 @@ ${orderSection(ctx, { heading: 'Chọn combo & điền địa chỉ nhận hàng
 
 function farm(ctx) {
   const { site } = ctx;
+  const pillars = [
+    ['Quy mô khép kín', 'Hệ thống nhà lưới bố mẹ, xưởng kệ đa tầng & phòng đóng gói tách khu độc lập, sản lượng ổn định 4 mùa.'],
+    ['Tự động hóa 27–30°C', 'Cảm biến nhiệt – ẩm, phun sương làm mát và thông gió vận hành tự động, kiểm soát vi khí hậu chính xác.'],
+    ['Chuẩn tươi 35g/hũ', 'Thu trứng tươi mỗi sáng, cân điện tử chính xác 35g/hũ trong phòng sạch bàn inox, ghi rõ ngày nở dự kiến.'],
+    ['An toàn môi trường', 'Xử lý 100% phụ phẩm sạch bằng vi sinh khép kín, không mùi hôi, không hóa chất, không xả thải bẩn.'],
+  ];
+  const zones = [
+    {
+      tag: 'Phân khu 01 · Nhân giống',
+      title: 'Nhà lưới ruồi bố mẹ quy mô lớn',
+      img: '/img/farm-nha-luoi-bo-me.jpg',
+      alt: 'Khu nhà lưới ruồi lính đen bố mẹ hiện đại, sạch thoáng với các dãy lồng lưới đồng bộ',
+      desc: 'Thiết kế khung thép mạ kẽm cao thoáng, ánh sáng tán xạ kết hợp hệ thống đèn hỗ trợ giao phối quanh năm (kể cả mùa lạnh miền Bắc). Đàn ruồi bố mẹ được tuyển chọn khỏe mạnh giúp tỷ lệ thụ tinh cao và trứng nở đồng đều.',
+    },
+    {
+      tag: 'Phân khu 02 · Công nghệ tự động',
+      title: 'Xưởng nuôi kệ đa tầng & kiểm soát vi khí hậu',
+      img: '/img/farm-kiem-soat-nhiet-am-tu-dong.jpg',
+      alt: 'Hệ thống tủ cảm biến điều khiển nhiệt độ độ ẩm tự động, giàn phun sương và dãy kệ nuôi nhiều tầng',
+      desc: 'Ấu trùng được nuôi đồng bộ trên hệ thống kệ thép nhiều tầng tiết kiệm diện tích và dễ vệ sinh. Tủ điều khiển trung tâm tự động kích hoạt phun sương, quạt hút thông gió duy trì ổn định 27–30°C và độ ẩm 65–70%.',
+    },
+    {
+      tag: 'Phân khu 03 · Kiểm định & Đóng gói',
+      title: 'Phòng thu trứng sạch, cân điện tử chuẩn 35g',
+      img: '/img/farm-phong-thu-trung-qc.jpg',
+      alt: 'Phòng thu trứng và kiểm định chất lượng với bàn inox sạch sẽ, cân điện tử và hũ nhựa nắp thoáng khí',
+      desc: 'Trứng thu trong ngày được xử lý trên bàn inox sạch bởi kỹ thuật viên mặc bảo hộ, đeo găng tay. Từng hũ được cân chuẩn 35g bằng cân điện tử, đóng nắp màng lọc thoáng khí để trứng khỏe suốt quá trình vận chuyển toàn quốc.',
+    },
+  ];
+  const ecoItems = [
+    ['Kiểm soát mùi hoàn toàn bằng vi sinh', 'Phụ phẩm đầu vào được chọn lọc sạch và ủ men vi sinh khép kín (EM / Trichoderma), giữ khay khô tơi, không bốc mùi hôi và không phát sinh ruồi nhà ra khu vực xung quanh.'],
+    ['100% không hóa chất & kháng sinh', 'Tuyệt đối không dùng thuốc trừ sâu, chất bảo quản hay kháng sinh trong toàn bộ khu nuôi — đảm bảo trứng giống khỏe mạnh và nguồn sâu thương phẩm an toàn cho vật nuôi.'],
+    ['Năng lượng xanh & tuần hoàn nước', 'Hệ thống điện mặt trời áp mái hỗ trợ vận hành quạt, đèn và cảm biến; nguồn nước vệ sinh được thu gom lắng lọc sinh học để tưới cây xanh quanh khuôn viên trại.'],
+    ['Khép kín phân bón hữu cơ (Frass)', 'Toàn bộ bã phân sâu sau sàng lọc được ủ hoai đóng bao chuẩn sạch, quay vòng bón cho vườn rau hữu cơ và cây ăn trái — không bỏ phí, không xả thải ra môi trường.'],
+  ];
+
   return layout(ctx, {
-    title: 'Trang trại', path: '/trang-trai', description: plainText(site.farm), image: '/img/ruoi-linh-den-de-trung.jpg',
-    body: `${pageHead('Trang trại của chúng tôi', 'Nuôi ruồi lính đen bố mẹ, thu trứng mỗi ngày, cân đủ 35g/hũ và giao đi toàn quốc.', 'Quy trình sản xuất')}
-<section class="section"><div class="wrap prose narrow farm">${markdown(site.farm)}</div></section>
+    title: 'Trang trại công nghệ cao', path: '/trang-trai',
+    description: 'Trang trại nuôi ruồi lính đen quy mô lớn, ứng dụng công nghệ kiểm soát nhiệt ẩm tự động, thu trứng tươi chuẩn 35g/hũ mỗi ngày và vận hành tuần hoàn an toàn môi trường.',
+    image: '/img/farm-toan-canh-hien-dai.jpg',
+    body: `${pageHead('Trang trại công nghệ cao', 'Quy mô nhà lưới khép kín, ứng dụng kỹ thuật kiểm soát vi khí hậu tự động, thu trứng tươi chuẩn 35g mỗi ngày và cam kết an toàn môi trường.', 'Quy mô & Công nghệ')}
+
+<section class="section">
+  <div class="wrap">
+    <figure class="farm-hero" data-reveal>
+      <img src="/img/farm-toan-canh-hien-dai.jpg" alt="Toàn cảnh trang trại nông nghiệp tuần hoàn quy mô lớn với dãy nhà lưới điện mặt trời và vườn cây xanh sạch" loading="eager">
+      <figcaption>Toàn cảnh khu trang trại nhà lưới khép kín tích hợp điện mặt trời, hồ lắng sinh học và vườn cây hữu cơ tuần hoàn</figcaption>
+    </figure>
+    <div class="farm-stats">
+      ${pillars.map(([t, d], i) => `<div class="farm-stat" data-reveal style="--d:${i}">
+        <strong>${esc(t)}</strong>
+        <p>${esc(d)}</p>
+      </div>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center-h" data-reveal>
+      <p class="eyebrow">Cơ sở vật chất & Kỹ thuật</p>
+      <h2>3 phân khu chuyên biệt — Kiểm soát chất lượng từng công đoạn</h2>
+      <p class="lead">Tách biệt hoàn toàn khu nhân giống, khu nuôi ấu trùng và phòng đóng gói để đảm bảo vệ sinh sinh học và độ đồng đều cao nhất cho mỗi hũ trứng 35g.</p>
+    </div>
+    <div class="farm-zones">
+      ${zones.map((z, i) => `<article class="card farm-zone" data-reveal style="--d:${i}">
+        <div class="card-media"><img class="card-img" src="${z.img}" alt="${esc(z.alt)}" loading="lazy"></div>
+        <div class="card-body">
+          <p class="farm-zone-tag">${esc(z.tag)}</p>
+          <h3>${esc(z.title)}</h3>
+          <p>${esc(z.desc)}</p>
+        </div>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="farm-eco" data-reveal>
+      <figure class="farm-eco-media">
+        <img src="/img/farm-he-thong-moi-truong-tuan-hoan.jpg" alt="Khu xử lý phân hữu cơ tuần hoàn bằng vi sinh khép kín ngay cạnh vườn rau xanh sạch tại trang trại" loading="lazy">
+        <figcaption>Khu ủ vi sinh khép kín và đóng bao phân hữu cơ phục vụ vườn rau sạch quanh trại</figcaption>
+      </figure>
+      <div class="farm-eco-body">
+        <p class="eyebrow">Phát triển bền vững</p>
+        <h2>Cam kết 100% an toàn môi trường & nông nghiệp tuần hoàn</h2>
+        <p class="lead">Trang trại vận hành theo tiêu chí <strong>không mùi hôi — không nước thải bẩn — không hóa chất độc hại</strong>, biến phụ phẩm hữu cơ thành nguồn đạm sạch và phân bón cho đất.</p>
+        <div class="farm-eco-list">
+          ${ecoItems.map(([t, d]) => `<div class="farm-eco-item">
+            <span class="farm-eco-ic">${icon('check', 'ic-sm')}</span>
+            <div><strong>${esc(t)}</strong><p>${esc(d)}</p></div>
+          </div>`).join('')}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap prose narrow farm" data-reveal>${markdown(site.farm)}</div>
+</section>
+
 <section class="section cta"><div class="wrap cta-in">
-  <h2>Muốn đặt trứng giống 35g trực tiếp từ trại?</h2>
-  <p>Đặt trực tuyến trong 30 giây — miễn phí ship toàn quốc từ 2 hũ (130.000đ).</p>
+  <h2>Muốn đặt trứng giống 35g trực tiếp từ trang trại?</h2>
+  <p>Đặt trực tuyến trong 30 giây — miễn phí ship toàn quốc từ 2 hũ (130.000đ), kèm hướng dẫn ấp nở chi tiết.</p>
   <div class="actions"><a class="btn btn-amber btn-lg btn-sheen" href="/dat-hang">Đặt trứng ngay</a>${ctaButtons(site) || '<a class="btn btn-hero-outline" href="/lien-he">Liên hệ</a>'}</div>
 </div></section>`,
   });

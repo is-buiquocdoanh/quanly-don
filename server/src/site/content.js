@@ -149,27 +149,16 @@ export const SITE_DEFAULTS = {
     { name: 'Combo trại 3 – 5 hũ (35g/hũ)', spec: 'Miễn ship · 3 hũ 195k · 4 hũ 250k · 5 hũ 300k', price: 300000, image: '/img/combo-5-hu-35g.jpg',
       desc: 'Dành cho hộ nuôi nhiều hoặc nuôi gối đầu quanh tháng. Đặt 5 hũ chỉ còn 60.000đ/hũ — tiết kiệm 25.000đ và miễn phí ship.' },
   ],
-  farm: `## Trang trại của chúng tôi
-Chúng tôi nuôi đàn ruồi lính đen bố mẹ để lấy trứng, thu trứng hằng ngày rồi cân chuẩn **35g/hũ**, đóng hũ thoáng khí và gửi đi trong thời gian ngắn nhất để trứng đến tay khách vẫn tươi, nở đều.
+  farm: `## Quy trình sản xuất khép kín 4 bước mỗi ngày
+1. **Tuyển chọn ruồi bố mẹ & thu trứng tươi:** Đàn ruồi lính đen bố mẹ được nuôi trong nhà lưới khép kín kiểm soát nhiệt – ẩm tự động, đẻ trứng tập trung trên thanh gỗ sạch và được thu hoạch nhẹ tay mỗi sáng.
+2. **Kiểm định chất lượng & cân chuẩn 35g/hũ:** Trứng sau thu hoạch được kiểm tra độ tươi trong phòng thao tác bàn inox, cân điện tử chính xác **35g/hũ** — tuyệt đối không trộn trứng cũ, không để lưu kho.
+3. **Đóng hũ thoáng khí chuyên dụng:** Hũ nhựa PET trong có nắp vặn màng lọc thoáng khí chống sốc nhiệt khi vận chuyển, trên nắp ghi rõ khối lượng và **ngày nở dự kiến** để bà con chủ động chuẩn bị khay.
+4. **Giao nhanh toàn quốc & hỗ trợ 1-1:** Đóng thùng carton chắc chắn gửi đi trong ngày (miễn phí ship từ 2 hũ), kèm tài liệu hướng dẫn ấp nở chi tiết và kỹ thuật viên đồng hành qua Zalo / Messenger suốt lứa nuôi.
 
-![Ruồi lính đen trưởng thành đẻ trứng trên thanh gỗ](/img/ruoi-linh-den-de-trung.jpg)
-
-## Từ ruồi bố mẹ đến hũ trứng 35g
-1. **Ruồi đẻ trứng** vào các khe của thanh gỗ đặt trong chuồng nuôi.
-2. **Thu trứng** mỗi ngày, gỡ nhẹ khỏi thanh gỗ để không làm dập trứng.
-3. **Cân chuẩn 35g và đóng hũ** thoáng khí. Trên nắp ghi rõ khối lượng và ngày nở dự kiến.
-4. **Đóng thùng, gửi đi** qua đơn vị vận chuyển toàn quốc (miễn ship từ 2 hũ), kèm hướng dẫn ấp nở.
-
-![Trứng vừa thu trên khung gỗ](/img/thu-trung.jpg)
-
-![Trứng được đóng hũ thoáng khí chuẩn bị giao đi](/img/combo-5-hu-35g.jpg)
-
-![Sâu canxi béo mập cho đàn gà thả vườn](/img/ga-tha-vuon.jpg)
-
-## Vì sao chọn trứng 35g của trại
-- Trứng thu **trong ngày**, cân đủ **35g/hũ**, không để lưu kho.
-- Mỗi hũ ghi **ngày nở**, khách biết chuẩn bị khay nuôi trước.
-- Giá minh bạch: **65.000đ/hũ**, **miễn phí giao hàng từ 2 hũ**, hỗ trợ kỹ thuật 1-1 qua tin nhắn.`,
+## Cam kết từ trang trại tới bà con
+- **Nguồn giống ổn định 4 mùa:** Chủ động hệ thống đèn, sưởi và phun sương nên luôn có trứng tươi đều đặn cả mùa hè lẫn mùa đông miền Bắc.
+- **Canh tác xanh – an toàn môi trường:** Không hóa chất độc hại, xử lý mùi bằng vi sinh, toàn bộ phụ phẩm và phân sâu được tuần hoàn thành phân bón hữu cơ cho vườn cây.
+- **Giá minh bạch, hỗ trợ tận tâm:** Chỉ **65.000đ/hũ chuẩn 35g**, miễn phí giao hàng từ 2 hũ (130.000đ), được kiểm tra hàng trước khi thanh toán COD.`,
   usage: `## Cách ấp trứng
 - Mở nắp, đặt hũ (hoặc rải trứng lên giấy) **phía trên** khay thức ăn ẩm như cám trộn nước, bã đậu, để sâu non nở ra tự rơi xuống ăn.
 - Để nơi râm mát, thoáng, tránh nắng trực tiếp và kiến. Nhiệt độ ấm khoảng 25–30°C trứng nở nhanh và đều hơn.
