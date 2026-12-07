@@ -122,6 +122,9 @@ Vào Facebook → **Cài đặt và quyền riêng tư → Cài đặt → Ứng
 // ---------------------------------------------------------------- Thông tin shop
 // Sản phẩm: TRỨNG ruồi lính đen (trứng sâu canxi) để khách tự ấp nở, nuôi thành sâu canxi cho gà, vịt, chim, cá ăn.
 export const SITE_DEFAULTS = {
+  // tên miền website bán hàng — sửa 1 chỗ này (web → Website → Thông tin shop) khi đổi tên miền.
+  // www.<tên miền> tự chuyển về <tên miền>; mọi tên miền khác (vd don.<tên miền>) mở web quản lý đơn.
+  domain: 'trungsaucannxi.com',
   brand: 'Trứng Sâu Canxi',
   tagline: 'Trứng ruồi lính đen 35g/hũ — tự nuôi sâu canxi tại nhà',
   hero_text: 'Chỉ từ 1–2 hũ trứng chuẩn 35g, sau 2–3 tuần đã có nguồn sâu canxi giàu đạm, giàu canxi cho gà, vịt, chim, cá. Sâu ăn bã đậu, rau củ, cơm thừa — giảm tiền cám, xử lý rác hữu cơ. Miễn phí ship toàn quốc từ 2 hũ.',
@@ -245,6 +248,19 @@ export function getSite() {
   return site;
 }
 
+/** "https://www.TenMien.com/abc" → "tenmien.com". Trả '' nếu không phải tên miền. */
+export function normDomain(v) {
+  const d = String(v || '').trim().toLowerCase().replace(/^[a-z]+:\/\//, '').replace(/[/?#:].*$/, '').replace(/^www\./, '').replace(/\.$/, '');
+  return /^(?=.{3,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/.test(d) ? d : '';
+}
+export const siteDomain = () => normDomain(getSite().domain) || SITE_DEFAULTS.domain;
+/** Các tên miền mở website bán hàng: tên miền đã cài + www, site.localhost (chạy thử), thêm SITE_HOSTS trong .env nếu có. */
+export function siteHosts() {
+  const d = siteDomain();
+  const extra = String(process.env.SITE_HOSTS || '').split(',').map((h) => h.trim().toLowerCase()).filter(Boolean);
+  return new Set([d, 'www.' + d, 'site.localhost', ...extra]);
+}
+
 const TEXT_FIELDS = ['brand', 'tagline', 'hero_text', 'hero_image', 'logo', 'phone', 'zalo', 'messenger', 'fanpage', 'tiktok',
   'email', 'address', 'map_url', 'business_name', 'business_no', 'tax_code', 'fb_pixel_id', 'fb_capi_token', 'fb_test_code'];
 
@@ -259,6 +275,11 @@ export function saveSite(input) {
   if ('fb_pixel_id' in input) {
     next.fb_pixel_id = String(input.fb_pixel_id || '').replace(/\s/g, '');
     if (next.fb_pixel_id && !/^\d{8,20}$/.test(next.fb_pixel_id)) throw bad('Pixel ID là dãy số (15–16 số) lấy trong Trình quản lý sự kiện của Facebook');
+  }
+  if ('domain' in input) {
+    next.domain = normDomain(input.domain);
+    if (!next.domain) throw bad('Tên miền không đúng. Ghi dạng tenmien.com (không cần https://, không cần www)');
+    if (next.domain.startsWith('don.')) throw bad('Đây là tên miền của web quản lý đơn. Ghi tên miền website bán hàng, vd tenmien.com');
   }
   if ('fb_capi_token' in input) next.fb_capi_token = String(input.fb_capi_token || '').replace(/\s/g, '').slice(0, 400);
   if ('fb_test_code' in input) next.fb_test_code = String(input.fb_test_code || '').replace(/[^\w]/g, '').slice(0, 40);

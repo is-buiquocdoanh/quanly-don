@@ -9,7 +9,7 @@ import {
 } from './orders.js';
 import { listKho, khoIdOrNull, adoptUnassigned, khoName } from './kho.js';
 import { aiEnabled, aiParse } from './ai.js';
-import { getSite, saveSite, POLICIES, POST_CATEGORIES, listPosts, getPost, savePost, deletePost } from './site/content.js';
+import { getSite, saveSite, siteDomain, normDomain, POLICIES, POST_CATEGORIES, listPosts, getPost, savePost, deletePost } from './site/content.js';
 import { markdown } from './site/markdown.js';
 import { siteStats } from './site/stats.js';
 import { saveUpload, listUploads } from './site/uploads.js';
@@ -93,6 +93,7 @@ add('GET', '/api/bootstrap', 'any', ({ user }) => ({
   khos: user.role === 'admin' ? listKho() : [],
   statuses: STATUS,
   today: todayVN(),
+  site_domain: siteDomain(), // tên miền website bán hàng (Website → Thông tin shop)
 }));
 
 add('POST', '/api/me/password', 'any', ({ user, body }) => {
@@ -306,7 +307,13 @@ add('DELETE', '/api/users/:id', 'admin', ({ params, user }) => {
 // ---------------------------------------------------------------- Website công khai (trungsaucannxi.com)
 
 add('GET', '/api/site', 'admin', () => ({ site: getSite(), policies: POLICIES }));
-add('PUT', '/api/site', 'admin', ({ body }) => ({ site: saveSite(body) }));
+add('PUT', '/api/site', 'admin', ({ body, baseUrl }) => {
+  // đặt tên miền website trùng tên miền đang mở trang quản lý → trang quản lý biến thành website, không vào lại được
+  const d = 'domain' in body ? normDomain(body.domain) : '';
+  const here = String(baseUrl || '').replace(/^[a-z]+:\/\//, '').replace(/:\d+$/, '').toLowerCase();
+  if (d && (here === d || here === 'www.' + d)) throw bad(`${d} đang là địa chỉ của trang quản lý đơn này. Website bán hàng cần tên miền khác (trang quản lý dùng don.${d})`);
+  return { site: saveSite(body) };
+});
 add('GET', '/api/site/stats', 'admin', ({ query }) => siteStats(String(query.from || ''), String(query.to || '')));
 add('GET', '/api/posts', 'admin', () => ({ posts: listPosts({ all: true, limit: 500 }), categories: POST_CATEGORIES }));
 add('GET', '/api/posts/:id', 'admin', ({ params }) => {

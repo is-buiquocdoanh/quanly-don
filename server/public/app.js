@@ -10,7 +10,7 @@ const num = (n) => (Number(n) || 0).toLocaleString('vi-VN');
 const pct = (x) => (Math.round((Number(x) || 0) * 1000) / 10).toLocaleString('vi-VN') + '%';
 const dt = (s) => (s ? `${s.slice(8, 10)}/${s.slice(5, 7)} ${s.slice(11, 16)}` : '');
 const dd = (s) => (s ? `${s.slice(8, 10)}/${s.slice(5, 7)}` : '');
-const S = { user: null, settings: {}, pages: [], khos: [], statuses: {}, today: '' };
+const S = { user: null, settings: {}, pages: [], khos: [], statuses: {}, today: '', site_domain: '' };
 
 function addDays(date, n) {
   const d = new Date(date + 'T00:00:00Z');
@@ -262,7 +262,7 @@ window.addEventListener('hashchange', route);
 async function boot() {
   try {
     const b = await api('GET', '/api/bootstrap');
-    Object.assign(S, { user: b.user, settings: b.settings, pages: b.pages, khos: b.khos || [], statuses: b.statuses, today: b.today });
+    Object.assign(S, { user: b.user, settings: b.settings, pages: b.pages, khos: b.khos || [], statuses: b.statuses, today: b.today, site_domain: b.site_domain || '' });
   } catch {
     return; // showLogin đã được gọi
   }
@@ -1135,10 +1135,10 @@ async function openCustomer(id, onDone) {
 // ================================================================ WEBSITE (trungsaucannxi.com)
 // Sửa nội dung website công khai: thông tin shop, sản phẩm, bài viết blog, chính sách.
 const webState = { tab: 'traffic' };
-// địa chỉ website công khai: don.trungsaucannxi.com → trungsaucannxi.com; chạy thử trên máy → site.localhost
+// địa chỉ website công khai = tên miền cài ở Website → Thông tin shop; chạy thử trên máy → site.localhost
 const siteUrl = () => (/^(localhost|127\.)/.test(location.hostname)
   ? `${location.protocol}//site.localhost${location.port ? ':' + location.port : ''}`
-  : `${location.protocol}//${location.hostname.replace(/^don\./, '')}`);
+  : `https://${S.site_domain || location.hostname.replace(/^don\./, '')}`);
 
 /** Thu nhỏ ảnh trước khi tải lên (cạnh dài ≤ 1600px, JPEG) → nhẹ, nhanh, không vượt 5 MB. */
 async function uploadImage(file) {
@@ -1380,6 +1380,9 @@ VIEWS.website = async (root) => {
   function showInfo(body, s) {
     const T = (n, l, ph = '', full = false) => `<label${full ? ' class="full"' : ''}>${l}<input name="${n}" value="${esc(s[n])}" placeholder="${esc(ph)}"></label>`;
     body.innerHTML = `<form class="card form" id="wf">
+      <div class="full form-sep">Tên miền</div>
+      <label class="full">Tên miền website bán hàng<input name="domain" value="${esc(s.domain)}" placeholder="tenmien.com" spellcheck="false" autocapitalize="off">
+        <span class="muted small">Đổi tên miền chỉ cần sửa ở đây. <b>${esc(s.domain || 'tenmien.com')}</b> và www.${esc(s.domain || 'tenmien.com')} mở website bán hàng, <b>don.${esc(s.domain || 'tenmien.com')}</b> mở trang quản lý đơn. Trên Cloudflare Tunnel cần trỏ cả 3 địa chỉ về <code>http://web:3000</code>.</span></label>
       <div class="full form-sep">Thương hiệu</div>
       ${T('brand', 'Tên thương hiệu')}${T('tagline', 'Khẩu hiệu (tiêu đề trang chủ)')}
       <label class="full">Giới thiệu ngắn ở trang chủ<textarea name="hero_text" rows="3">${esc(s.hero_text)}</textarea></label>
@@ -1396,7 +1399,12 @@ VIEWS.website = async (root) => {
       ${mdField('usage', s.usage, 'Cách dùng và bảo quản (hiện ở trang chủ + trang Sản phẩm)', 8)}
     </form>
     <div class="actions"><span class="spacer"></span><button class="btn" id="wsave">Lưu thông tin</button></div>`;
-    $('#wsave').addEventListener('click', (e) => save(formData($('#wf')), e.currentTarget));
+    $('#wsave').addEventListener('click', async (e) => {
+      const data = formData($('#wf'));
+      await save(data, e.currentTarget);
+      const b = await api('GET', '/api/bootstrap').catch(() => null);
+      if (b && b.site_domain !== S.site_domain) { S.site_domain = b.site_domain; VIEWS.website(root).catch(fail); }
+    });
   }
 
   function showProducts(body, s) {

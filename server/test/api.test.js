@@ -785,6 +785,21 @@ function sitePost(p, body, host = 'site.localhost') {
   });
 }
 
+test('website: đổi tên miền trên web (1 chỗ), www tự chuyển, chặn tên miền của trang quản lý', async () => {
+  assert.equal((await admin('GET', '/api/bootstrap')).site_domain, 'trungsaucannxi.com');
+  assert.equal((await admin('PUT', '/api/site', { domain: 'https://www.TenMoi.vn/abc' })).site.domain, 'tenmoi.vn');
+  assert.equal((await admin('GET', '/api/bootstrap')).site_domain, 'tenmoi.vn');
+  assert.equal((await siteGet('/', 'tenmoi.vn')).status, 200);
+  assert.match((await siteGet('/', 'tenmoi.vn')).body, /<html/);
+  const www = await siteGet('/blog', 'www.tenmoi.vn');
+  assert.deepEqual([www.status, www.headers.location], [301, 'https://tenmoi.vn/blog']);
+  assert.doesNotMatch((await siteGet('/', 'trungsaucannxi.com')).body, /dat-hang/); // tên miền cũ → trang quản lý
+  assert.match((await admin('PUT', '/api/site', { domain: 'abc' })).error, /Tên miền không đúng/);
+  assert.match((await admin('PUT', '/api/site', { domain: 'don.tenmoi.vn' })).error, /web quản lý/);
+  await admin('PUT', '/api/site', { domain: 'trungsaucannxi.com' });
+  assert.equal((await siteGet('/', 'trungsaucannxi.com')).status, 200);
+});
+
 test('website: trang đặt hàng, đặt đơn trực tiếp vào quản lý đơn, chống spam + Sổ đỏ, lọc kiến thức nông nghiệp', async () => {
   // Các trang mới & tài nguyên JS
   const dh = await siteGet('/dat-hang');
