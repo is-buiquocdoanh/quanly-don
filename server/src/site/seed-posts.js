@@ -652,7 +652,7 @@ Nếu nhà bạn sẵn cam rụng, bưởi dạt hay dứa thừa, hãy làm đ�
 - Trộn **tối đa 20–25% ruột hoa quả chua băm nhỏ** với **75–80% nguyên liệu khô và giàu đạm** như **bã đậu tươi, cám gạo khô, cám ngô, bã bia hoặc cơm thừa**.
 - **Mẹo trung hòa axit tự nhiên:** Rắc thêm một nhúm nhỏ **bột vỏ trứng nghiền mịn hoặc bột đá vôi (CaCO₃, khoảng 0,5–1% khối lượng thức ăn)** vào hỗn hợp. Cách này vừa giúp **nâng pH bớt chua**, vừa bổ sung thêm canxi cho đàn sâu!
 
-![Trộn phần ruột cam, dứa băm nhỏ (đã bỏ vỏ tinh dầu) với nhiều bã đậu và cám khô để hút nước, trung hòa axit và bổ sung đạm](/img/so-che-hoa-qua-chua-tron-cam.jpg)
+![Trộn phần ruột cam, dứa băm nhỏ (đã bỏ vỏ tinh dầu) với nhiều bã đậu và cám khô để hút nước, trung hòa axit và bổ sung đạm](/img/phoi-tron-hoa-qua-chua-ba-dau.jpg)
 
 ### Bước 4: Kiểm tra độ ẩm chuẩn và quan sát sau 2–3 giờ
 - Bóp thử một nắm hỗn hợp trong lòng bàn tay: phải **tơi ẩm và không chảy nước qua kẽ tay** (xem thêm cách kiểm tra độ ẩm chuẩn trong bài [Tại sao sâu bò lên thành khay](/blog/tai-sao-nuoi-sau-canxi-cu-bo-len-thanh-khay-ra-ngoai)).

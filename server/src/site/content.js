@@ -370,6 +370,10 @@ function seedPosts() {
     });
     setSetting('posts_seeded_v6', 1);
   }
+  if (!settings.posts_seeded_v7) {
+    db.prepare("UPDATE posts SET body = replace(body, '/img/so-che-hoa-qua-chua-tron-cam.jpg', '/img/phoi-tron-hoa-qua-chua-ba-dau.jpg') WHERE slug = 'sau-canxi-co-nuoi-duoc-bang-hoa-qua-chua-cam-buoi-nhieu-axit-khong'").run();
+    setSetting('posts_seeded_v7', 1);
+  }
 }
 
 const POST_COLS = 'id, slug, title, summary, cover, category, status, published_at, created_at, updated_at, length(body) AS body_len';
