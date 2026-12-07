@@ -16,7 +16,7 @@ Làm lần lượt 5 bước, xong bước nào đánh dấu bước đó. Bư�
 Khách nhắn vào Trang
       │
       ▼
-Meta (app trungsau_canxi) ──POST──►  https://don.doanhwork.com/api/meta/webhook   (bước 2, 3)
+Meta (app trungsau_canxi) ──POST──►  https://don.trungsaucannxi.com/api/meta/webhook   (bước 2, 3)
                                             │  web lưu tin, kiểm tra chữ ký
                                             ▼
                                      Claude API soạn câu trả lời                   (bước 4)

@@ -29,8 +29,8 @@ Server khởi động lại thì web tự chạy lại, không cần làm gì.
 
 | Hiện tượng | Kiểm tra |
 |---|---|
-| `https://don.doanhwork.com` báo lỗi 1033 hoặc 502 | `./deploy.sh --status`: tunnel hoặc web đang không chạy. Xem `docker compose logs tunnel` (token sai?) |
-| Tên miền không vào được, Cloudflare báo *Pending* | Nameserver ở Vietnix chưa đổi đúng ([Giai đoạn 2](2-ten-mien-cloudflare.md), mục 1.2), kiểm tra bằng `dig NS doanhwork.com +short` |
+| `https://don.trungsaucannxi.com` báo lỗi 1033 hoặc 502 | `./deploy.sh --status`: tunnel hoặc web đang không chạy. Xem `docker compose logs tunnel` (token sai?) |
+| Tên miền không vào được, Cloudflare báo *Pending* | Nameserver ở Vietnix chưa đổi đúng ([Giai đoạn 2](2-ten-mien-cloudflare.md), mục 1.2), kiểm tra bằng `dig NS trungsaucannxi.com +short` |
 | `deploy.sh` báo không lấy được code từ GitHub | Deploy key ([Giai đoạn 3](3-cai-dat-server.md), mục 2), thử `ssh -T github-quanly-don` |
 | Lỗi quyền ghi `data/` | `sudo chown -R 1000:1000 ~/apps/quanly-don/data` |
 | Sao lưu Google Drive báo lỗi | [Giai đoạn 6](6-sao-luu.md), cuối mục 2 |

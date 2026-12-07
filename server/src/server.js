@@ -20,7 +20,7 @@ const PUBLIC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '.
 const SITE_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../site');
 // Tên miền của website công khai (giới thiệu, blog, chính sách). Tên miền khác → web quản lý đơn.
 // site.localhost: chạy thử trên máy (http://site.localhost:3000).
-const SITE_HOSTS = (process.env.SITE_HOSTS || 'doanhwork.com,www.doanhwork.com,site.localhost')
+const SITE_HOSTS = (process.env.SITE_HOSTS || 'trungsaucannxi.com,www.trungsaucannxi.com,site.localhost')
   .split(',').map((h) => h.trim().toLowerCase()).filter(Boolean);
 const BACKUP_DIR = path.join(DATA_DIR, 'backups');
 const KEEP_BACKUPS = Number(process.env.KEEP_BACKUPS) || 30;
@@ -153,7 +153,7 @@ function serveSiteImg(res, name) {
 /** Website công khai. GET/HEAD các trang + POST /api/dat-hang đặt đơn công khai; không lộ API quản lý. */
 async function serveSite(req, res, url, host, proto) {
   const { pathname } = url;
-  // www.doanhwork.com → doanhwork.com (1 địa chỉ duy nhất cho Google)
+  // www.trungsaucannxi.com → trungsaucannxi.com (1 địa chỉ duy nhất cho Google)
   if (host.startsWith('www.') && SITE_HOSTS.includes(host.slice(4))) {
     res.writeHead(301, { Location: `${proto}://${host.slice(4)}${pathname}${url.search}` });
     res.end();

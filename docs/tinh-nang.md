@@ -4,7 +4,7 @@ Tra cứu: mỗi trang trên web làm được gì, dành cho ai. Cài đặt th
 
 ## Website giới thiệu
 
-Website công khai ở doanhwork.com (sản phẩm, trang trại, blog, chính sách), sửa ở mục **Website** trong web quản lý. Xem [Giai đoạn 9](9-website.md).
+Website công khai ở trungsaucannxi.com (sản phẩm, trang trại, blog, chính sách), sửa ở mục **Website** trong web quản lý. Xem [Giai đoạn 9](9-website.md).
 
 - **Đặt hàng trên website** (`/dat-hang`): đơn vào thẳng Đơn hàng, page = **🌐 Website**.
 - **Truy cập & quảng cáo** (tab đầu của mục Website): khách truy cập, lượt xem, khách mới, nguồn (Quảng cáo Facebook, Facebook, Google, Zalo, Trực tiếp…), thiết bị (điện thoại / máy tính), hệ điều hành, trình duyệt / trong app Facebook, trang xem nhiều, lượt bấm (Gọi, Zalo, Messenger, nút Đặt), phễu đặt hàng, giờ truy cập, chiến dịch (utm_campaign), 40 lượt gần nhất. Tự đếm, không tính bot, không lưu IP, giữ 400 ngày.

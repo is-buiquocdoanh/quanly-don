@@ -59,7 +59,7 @@ Quên bước này thì web vẫn chạy bình thường, chỉ thiếu nút t�
 ```
 Kiểm tra:
 - Ngay trên server: `curl http://localhost:3010/api/health` (cổng `WEB_PORT` trong `.env`; atlasweb đã dùng 3000)
-- Từ bất kỳ đâu: `https://don.doanhwork.com`. Ở Cloudflare Zero Trust, tunnel phải hiện **HEALTHY**.
+- Từ bất kỳ đâu: `https://don.trungsaucannxi.com`. Ở Cloudflare Zero Trust, tunnel phải hiện **HEALTHY**.
 
 > **Khi deploy.sh hoặc docker-compose.yml trong repo có thay đổi**, chép lại bản mới:
 > `cd ~/apps/quanly-don && git -C src pull && cp src/deploy/deploy.sh src/deploy/docker-compose.yml src/deploy/backup-gdrive.sh .`

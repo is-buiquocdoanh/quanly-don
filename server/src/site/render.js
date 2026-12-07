@@ -1,4 +1,4 @@
-// Website công khai (doanhwork.com): bán hũ trứng sâu canxi chuẩn 35g theo combo, đặt đơn trực tiếp, kiến thức nuôi sâu & nông nghiệp.
+// Website công khai (trungsaucannxi.com): bán hũ trứng sâu canxi chuẩn 35g theo combo, đặt đơn trực tiếp, kiến thức nuôi sâu & nông nghiệp.
 import { esc, markdown, plainText } from './markdown.js';
 import { getSite, getPriceTable, POLICIES, POST_CATEGORIES, listPosts, getPost, HOME } from './content.js';
 

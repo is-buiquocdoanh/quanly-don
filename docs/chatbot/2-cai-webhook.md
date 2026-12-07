@@ -6,14 +6,14 @@
 
 | Điều kiện | Ở shop |
 |---|---|
-| URL phải là **https** | Đã đạt: `https://don.doanhwork.com` có chứng chỉ của Cloudflare |
+| URL phải là **https** | Đã đạt: `https://don.trungsaucannxi.com` có chứng chỉ của Cloudflare |
 | **Mã xác minh** ở Meta giống hệt mã trên server | Do bạn dán, xem 2.3 |
 
 ## 2.2. Thử URL trước khi dán vào Meta
 
 Mở link sau trên trình duyệt, thay `MA_XAC_MINH` bằng đúng `META_VERIFY_TOKEN` đã nhập trên web:
 ```
-https://don.doanhwork.com/api/meta/webhook?hub.mode=subscribe&hub.challenge=12345&hub.verify_token=MA_XAC_MINH
+https://don.trungsaucannxi.com/api/meta/webhook?hub.mode=subscribe&hub.challenge=12345&hub.verify_token=MA_XAC_MINH
 ```
 
 | Kết quả | Nghĩa là |
@@ -26,7 +26,7 @@ https://don.doanhwork.com/api/meta/webhook?hub.mode=subscribe&hub.challenge=1234
 ## 2.3. Dán vào Meta
 
 1. App → **Cài đặt API Messenger** → **1. Định cấu hình webhooks** (app cũ: menu trái **Webhooks** → chọn **Page**).
-2. **URL gọi lại**: `https://don.doanhwork.com/api/meta/webhook` (copy ở mục **Messenger** của web cho khỏi gõ sai).
+2. **URL gọi lại**: `https://don.trungsaucannxi.com/api/meta/webhook` (copy ở mục **Messenger** của web cho khỏi gõ sai).
 3. **Xác minh mã**: dán đúng `META_VERIFY_TOKEN`.
 4. Bấm **Xác minh và lưu**.
 

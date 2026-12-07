@@ -1,4 +1,4 @@
-# Chạy quảng cáo chuyển đổi cho website (khách đặt hàng trên doanhwork.com)
+# Chạy quảng cáo chuyển đổi cho website (khách đặt hàng trên trungsaucannxi.com)
 
 Mục tiêu: chạy quảng cáo Facebook để khách **đặt hàng ngay trên website**. Facebook cần biết lúc nào có đơn, để tự tìm thêm người giống người đã mua. Muốn vậy phải gắn **Meta Pixel** và (nên có) **Conversions API** vào website.
 
@@ -61,9 +61,9 @@ Không gửi địa chỉ giao hàng. Gửi lỗi (mạng, Facebook bận) thì 
 
 1. Trình quản lý sự kiện → Pixel → tab **Kiểm tra sự kiện** (Test events) → chép **mã kiểm tra** (dạng `TEST12345`).
 2. Dán vào ô **Mã thử sự kiện** trên web → **Lưu**.
-3. Mở **doanhwork.com/dat-hang** trên điện thoại, đặt thử 1 đơn.
+3. Mở **trungsaucannxi.com/dat-hang** trên điện thoại, đặt thử 1 đơn.
 4. Trong tab Kiểm tra sự kiện phải thấy: PageView, ViewContent, InitiateCheckout, **Purchase** (cả "Trình duyệt" và "Máy chủ", ghi "Đã loại bỏ trùng lặp" là đúng).
-   Bấm vào Mua hàng (Máy chủ): phần khóa dữ liệu người dùng phải có Điện thoại, Tên, Họ, IP, Tác nhân người dùng, fbp, external_id, Quốc gia (và fbc nếu mở web bằng link có `?fbclid=...`, ví dụ `https://doanhwork.com/?fbclid=test123`).
+   Bấm vào Mua hàng (Máy chủ): phần khóa dữ liệu người dùng phải có Điện thoại, Tên, Họ, IP, Tác nhân người dùng, fbp, external_id, Quốc gia (và fbc nếu mở web bằng link có `?fbclid=...`, ví dụ `https://trungsaucannxi.com/?fbclid=test123`).
 5. Ở web quản lý, mục "Lần gửi gần nhất" phải ghi **✓ Facebook đã nhận**. Nếu ghi lỗi, đọc nội dung lỗi (thường là chép thiếu mã).
 6. **Xóa mã thử** rồi Lưu. Nếu không xóa, đơn gửi từ máy chủ chỉ hiện trong mục Kiểm tra, không được tính cho quảng cáo. Sau đó hủy đơn thử trong trang Đơn hàng.
 
@@ -71,7 +71,7 @@ Sau 1–2 ngày có đơn thật: Trình quản lý sự kiện → Tổng quan 
 
 ## Bước 5. Xác minh tên miền (1 lần)
 
-Cài đặt doanh nghiệp (Business settings) → **An toàn thương hiệu → Tên miền** → **Thêm** `doanhwork.com` → chọn cách **Cập nhật bản ghi DNS TXT** → chép dòng TXT → vào Cloudflare → DNS của doanhwork.com → **Add record** loại TXT, Name `@`, dán nội dung → Save → quay lại Facebook bấm **Xác minh** (có thể phải đợi vài phút).
+Cài đặt doanh nghiệp (Business settings) → **An toàn thương hiệu → Tên miền** → **Thêm** `trungsaucannxi.com` → chọn cách **Cập nhật bản ghi DNS TXT** → chép dòng TXT → vào Cloudflare → DNS của trungsaucannxi.com → **Add record** loại TXT, Name `@`, dán nội dung → Save → quay lại Facebook bấm **Xác minh** (có thể phải đợi vài phút).
 
 ## Bước 6. Tạo chiến dịch
 
@@ -80,7 +80,7 @@ Cài đặt doanh nghiệp (Business settings) → **An toàn thương hiệu �
    - **Vị trí chuyển đổi: Trang web**, chọn Pixel vừa tạo, **sự kiện chuyển đổi: Mua hàng** (Purchase).
    - Lúc mới chạy, website chưa có đơn nào thì Facebook học chậm. Nếu 1–2 tuần mà mỗi tuần chưa được khoảng 10–20 đơn từ web, có thể tạm chọn sự kiện **Bắt đầu thanh toán** (nhiều hơn, Facebook học nhanh hơn), sau đó đổi lại **Mua hàng**.
 3. Quảng cáo:
-   - **Link đích**: `https://doanhwork.com/dat-hang` (nút Chép có sẵn trên web).
+   - **Link đích**: `https://trungsaucannxi.com/dat-hang` (nút Chép có sẵn trên web).
    - **Tham số URL** (URL parameters, nằm dưới ô link): dán dòng có sẵn trên web:
      `utm_source=facebook&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`
      Nhờ dòng này, trang **Truy cập** biết khách nào đến từ quảng cáo nào, chiến dịch nào ra đơn.

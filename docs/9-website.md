@@ -1,13 +1,13 @@
-# Giai đoạn 9. Website giới thiệu (doanhwork.com)
+# Giai đoạn 9. Website giới thiệu (trungsaucannxi.com)
 
 > **Mục tiêu:** có website công khai giới thiệu sản phẩm, trang trại, blog kinh nghiệm và các chính sách, để khách xem, Google tìm thấy, Facebook / TikTok duyệt app. Nút "Đăng nhập quản lý" ở cuối trang dẫn sang web quản lý đơn.  
 > **Làm khi nào:** sau khi web quản lý đã chạy (Giai đoạn 4).  
 > **Thời gian:** khoảng 15 phút cài, còn lại là viết nội dung.
 
 ```
-https://doanhwork.com        ← website công khai (cùng server, cùng container với web quản lý)
-https://www.doanhwork.com    ← tự chuyển về doanhwork.com
-https://don.doanhwork.com    ← web quản lý đơn (như cũ)
+https://trungsaucannxi.com        ← website công khai (cùng server, cùng container với web quản lý)
+https://www.trungsaucannxi.com    ← tự chuyển về trungsaucannxi.com
+https://don.trungsaucannxi.com    ← web quản lý đơn (như cũ)
 ```
 
 Server nhìn **tên miền** để biết trả trang nào. Ở tên miền công khai không có API quản lý nào (gọi `/api/...` chỉ ra trang "Không tìm thấy").
@@ -39,28 +39,28 @@ Trang chủ có: số liệu nổi bật, *Sâu canxi là gì*, bảng dinh dư�
 
 ## 3. Nối tên miền gốc trên Cloudflare (✅ đã làm 24/11/2026)
 
-1. **Cloudflare → doanhwork.com → DNS → Records**: xóa bản ghi `A doanhwork.com → 103.200.23.139` (trang chờ của Vietnix; còn bản ghi này thì `doanhwork.com` vẫn hiện trang Vietnix) và `CNAME www` nếu có. Bấm vào dòng → **Edit** → **Delete**. **Giữ nguyên** bản ghi TXT `google-site-verification=…`.
+1. **Cloudflare → trungsaucannxi.com → DNS → Records**: xóa bản ghi `A trungsaucannxi.com → 103.200.23.139` (trang chờ của Vietnix; còn bản ghi này thì `trungsaucannxi.com` vẫn hiện trang Vietnix) và `CNAME www` nếu có. Bấm vào dòng → **Edit** → **Delete**. **Giữ nguyên** bản ghi TXT `google-site-verification=…`.
 2. **Zero Trust → Networks → Tunnels → quanly-don**. Giao diện mới không còn mục *Public Hostname*: ở sơ đồ **Routes** bấm **+ Add route** → **Published application**:
 
    | Subdomain | Domain | Service |
    |---|---|---|
-   | *(để trống)* | `doanhwork.com` | HTTP → `web:3000` |
-   | `www` | `doanhwork.com` | HTTP → `web:3000` |
+   | *(để trống)* | `trungsaucannxi.com` | HTTP → `web:3000` |
+   | `www` | `trungsaucannxi.com` | HTTP → `web:3000` |
 
-3. Kiểm tra lại **DNS → Records** phải có: `doanhwork.com | Tunnel | quanly-don`, `www.doanhwork.com | Tunnel | quanly-don`, `don.doanhwork.com | Tunnel | quanly-don`, và dòng TXT của Google.
-4. Đợi 1–2 phút rồi mở https://doanhwork.com bằng **tab ẩn danh** (trình duyệt có thể còn nhớ trang Vietnix).
+3. Kiểm tra lại **DNS → Records** phải có: `trungsaucannxi.com | Tunnel | quanly-don`, `www.trungsaucannxi.com | Tunnel | quanly-don`, `don.trungsaucannxi.com | Tunnel | quanly-don`, và dòng TXT của Google.
+4. Đợi 1–2 phút rồi mở https://trungsaucannxi.com bằng **tab ẩn danh** (trình duyệt có thể còn nhớ trang Vietnix).
 
 Kiểm tra nhanh bằng lệnh (máy nào cũng được):
 ```bash
-curl -sI https://doanhwork.com | head -1            # HTTP/2 200
-curl -sI https://www.doanhwork.com | grep -i location   # → https://doanhwork.com/
-curl -s https://doanhwork.com/api/orders -o /dev/null -w "%{http_code}
+curl -sI https://trungsaucannxi.com | head -1            # HTTP/2 200
+curl -sI https://www.trungsaucannxi.com | grep -i location   # → https://trungsaucannxi.com/
+curl -s https://trungsaucannxi.com/api/orders -o /dev/null -w "%{http_code}
 "   # 404: không lộ API quản lý
 ```
 
-Cloudflare có hiện khuyến nghị *"Email cannot reach @doanhwork.com"*: shop không dùng email theo tên miền nên bỏ qua.
+Cloudflare có hiện khuyến nghị *"Email cannot reach @trungsaucannxi.com"*: shop không dùng email theo tên miền nên bỏ qua.
 
-Không cần sửa `.env`: server mặc định coi `doanhwork.com`, `www.doanhwork.com` là website công khai. Đổi tên miền khác thì đặt `SITE_HOSTS=ten-mien.vn,www.ten-mien.vn` trong `.env`.
+Không cần sửa `.env`: server mặc định coi `trungsaucannxi.com`, `www.trungsaucannxi.com` là website công khai. Đổi tên miền khác thì đặt `SITE_HOSTS=ten-mien.vn,www.ten-mien.vn` trong `.env`.
 
 ## 4. Viết nội dung
 
@@ -93,12 +93,12 @@ Cách viết nội dung (Markdown):
 
 | Ô cần điền | Link |
 |---|---|
-| Website / Trang chủ | `https://doanhwork.com` |
-| Chính sách quyền riêng tư | `https://doanhwork.com/chinh-sach/bao-mat` |
-| Điều khoản dịch vụ | `https://doanhwork.com/chinh-sach/dieu-khoan` |
-| Hướng dẫn xóa dữ liệu | `https://doanhwork.com/chinh-sach/xoa-du-lieu` |
+| Website / Trang chủ | `https://trungsaucannxi.com` |
+| Chính sách quyền riêng tư | `https://trungsaucannxi.com/chinh-sach/bao-mat` |
+| Điều khoản dịch vụ | `https://trungsaucannxi.com/chinh-sach/dieu-khoan` |
+| Hướng dẫn xóa dữ liệu | `https://trungsaucannxi.com/chinh-sach/xoa-du-lieu` |
 
-Trước khi nộp: điền đủ **Liên hệ** và **thông tin hộ kinh doanh**, đọc lại các chính sách. Link cũ `https://don.doanhwork.com/privacy.html` (đã khai báo cho Google) vẫn chạy.
+Trước khi nộp: điền đủ **Liên hệ** và **thông tin hộ kinh doanh**, đọc lại các chính sách. Link cũ `https://don.trungsaucannxi.com/privacy.html` (đã khai báo cho Google) vẫn chạy.
 
 ## 6. Sắp làm
 

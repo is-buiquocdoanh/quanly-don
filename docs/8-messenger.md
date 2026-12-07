@@ -25,7 +25,7 @@ Vào web → mục **Messenger** → **Nhập / đổi mã Meta** → dán 3 mã
 ## 2. Nối webhook với web
 
 1. Meta → **Webhooks** → chọn **Page** ở cột trái.
-2. **URL gọi lại**: `https://don.doanhwork.com/api/meta/webhook` (copy ở mục **Messenger** của web).
+2. **URL gọi lại**: `https://don.trungsaucannxi.com/api/meta/webhook` (copy ở mục **Messenger** của web).
 3. **Xác minh mã**: dán đúng `META_VERIFY_TOKEN` → **Xác minh và lưu**. Báo lỗi thì xem lại bước 1 (đã bấm **Lưu mã** chưa).
 4. Kéo xuống danh sách trường, tìm **messages** → bật **Đăng ký**.
 5. **Messenger → Cài đặt API Messenger** → mục *Webhooks*: ở dòng page, bấm **Thêm gói đăng ký** và tick **messages**.
@@ -42,8 +42,8 @@ Dùng tài khoản Facebook của bạn (admin của app) nhắn vào page. Vào
      - Họ nhận được → **làm được chatbot ngay**, không cần xin Meta duyệt.
      - Báo lỗi → chụp lỗi gửi lại (thường là thiếu quyền, cần *Advanced access*).
    - **Không thấy gì** (trong khi tin của bạn ở bước 3 vẫn hiện) → app chỉ làm việc với người có vai trò. Thử chuyển app sang **Chính thức** (nút gạt cạnh *Chế độ ứng dụng* ở đầu trang Meta) rồi thử lại. Meta sẽ hỏi:
-     - **URL chính sách quyền riêng tư**: `https://don.doanhwork.com/privacy.html`
-     - **URL hướng dẫn xóa dữ liệu**: `https://don.doanhwork.com/privacy.html#xoa-du-lieu`
+     - **URL chính sách quyền riêng tư**: `https://don.trungsaucannxi.com/privacy.html`
+     - **URL hướng dẫn xóa dữ liệu**: `https://don.trungsaucannxi.com/privacy.html#xoa-du-lieu`
 
    Vẫn không thấy → cần xin quyền *Advanced access* cho `pages_messaging` (Xét duyệt ứng dụng → Quyền và tính năng).
 

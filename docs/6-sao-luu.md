@@ -31,18 +31,18 @@ rclone báo mã ứng dụng Google dùng chung của nó sẽ ngừng hoạt đ
 2. **APIs & Services → Library** → tìm **Google Drive API** → **Enable**.
 3. **Google Auth Platform** (Nền tảng xác thực của Google) → **Get started**: App name `quanly-don-backup`, email hỗ trợ, Audience **External**, email liên hệ → **Create**.
 4. **Xác minh tên miền** (Google bắt có trang chủ + chính sách bảo mật trên tên miền đã xác minh thì mới cho Publish):
-   - https://search.google.com/search-console → **Thêm tài sản** → ô **Miền** → `doanhwork.com`.
-   - Nút tự xác minh qua Cloudflare hay báo lỗi *401 Unauthorized*. Khi đó đổi **Hướng dẫn cho** sang *Bất kỳ nhà cung cấp DNS nào*, bấm **Sao chép** chuỗi `google-site-verification=…`, rồi vào Cloudflare → `doanhwork.com` → **DNS → Add record**: Type `TXT`, Name `@`, Content dán chuỗi → **Save** → quay lại bấm **Xác minh**.
+   - https://search.google.com/search-console → **Thêm tài sản** → ô **Miền** → `trungsaucannxi.com`.
+   - Nút tự xác minh qua Cloudflare hay báo lỗi *401 Unauthorized*. Khi đó đổi **Hướng dẫn cho** sang *Bất kỳ nhà cung cấp DNS nào*, bấm **Sao chép** chuỗi `google-site-verification=…`, rồi vào Cloudflare → `trungsaucannxi.com` → **DNS → Add record**: Type `TXT`, Name `@`, Content dán chuỗi → **Save** → quay lại bấm **Xác minh**.
    - **Không xóa** bản ghi TXT này, xóa là mất trạng thái đã xác minh.
 5. **Branding** (Xây dựng thương hiệu):
 
    | Ô | Điền |
    |---|---|
    | Logo | **để trống** (có logo là Google bắt gửi hồ sơ xét duyệt) |
-   | Trang chủ ứng dụng | `https://don.doanhwork.com` |
-   | Chính sách bảo mật | `https://don.doanhwork.com/privacy.html` (trang có sẵn trong web, file `server/public/privacy.html`) |
+   | Trang chủ ứng dụng | `https://don.trungsaucannxi.com` |
+   | Chính sách bảo mật | `https://don.trungsaucannxi.com/privacy.html` (trang có sẵn trong web, file `server/public/privacy.html`) |
    | Điều khoản sử dụng | để trống |
-   | Các miền được ủy quyền | `doanhwork.com` |
+   | Các miền được ủy quyền | `trungsaucannxi.com` |
 
    Bấm **Lưu**.
 6. **Audience** (Khán giả) → **Xuất bản ứng dụng** (Publish app) → **Xác nhận**. Trạng thái phải là **In production / Đang sản xuất**. Để *Testing* thì Google thu hồi quyền sau 7 ngày và sao lưu hằng tuần sẽ hỏng.

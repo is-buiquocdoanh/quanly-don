@@ -22,7 +22,7 @@ test('chuẩn hóa SĐT, tên, cookie', () => {
 
 test('Purchase: event_id = mã đơn, đủ khóa so khớp, bỏ khóa trống / sai', () => {
   const order = { code: 'DH261126-012', phone: '0343920003', name: 'Bùi Quốc Doanh', qty: 2, total: 130000, product: 'Hũ 35g' };
-  const p = buildPurchase(order, { ip: '113.1.2.3', ua: 'Mozilla/5.0', url: 'https://doanhwork.com/dat-hang', fbp: 'fb.1.1795673000000.1234567890', fbc: 'fb.1.1795673100000.IwAR2xYz' });
+  const p = buildPurchase(order, { ip: '113.1.2.3', ua: 'Mozilla/5.0', url: 'https://trungsaucannxi.com/dat-hang', fbp: 'fb.1.1795673000000.1234567890', fbc: 'fb.1.1795673100000.IwAR2xYz' });
   const e = p.data[0];
   assert.equal(e.event_name, 'Purchase');
   assert.equal(e.event_id, 'DH261126-012');
@@ -56,6 +56,6 @@ test('nhận diện thiết bị và nguồn', () => {
   assert.equal(classifySource({ us: 'facebook', um: 'paid' }), 'Quảng cáo Facebook');
   assert.equal(classifySource({ r: 'https://l.facebook.com/', fb: 1 }), 'Facebook');
   assert.equal(classifySource({ r: 'https://www.google.com/' }), 'Google');
-  assert.equal(classifySource({ r: 'https://doanhwork.com/blog' }, 'doanhwork.com'), 'Trực tiếp');
+  assert.equal(classifySource({ r: 'https://trungsaucannxi.com/blog' }, 'trungsaucannxi.com'), 'Trực tiếp');
   assert.equal(classifySource({}), 'Trực tiếp');
 });

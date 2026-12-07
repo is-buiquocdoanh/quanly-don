@@ -12,7 +12,7 @@ Làm lần lượt từ trên xuống. Mỗi giai đoạn là một file ngắn,
 | 6 | [Sao lưu (server + Google Drive)](6-sao-luu.md) | Một lần (Google Drive) |
 | 7 | [Vận hành hằng ngày và xử lý sự cố](7-van-hanh-su-co.md) | Khi cần tra cứu |
 | 8 | [Messenger: kiểm tra trước khi làm chatbot](8-messenger.md) | Trước khi làm chatbot |
-| 9 | [Website giới thiệu (doanhwork.com)](9-website.md) | Một lần, rồi viết bài dần |
+| 9 | [Website giới thiệu (trungsaucannxi.com)](9-website.md) | Một lần, rồi viết bài dần |
 
 Chatbot Messenger (làm sau giai đoạn 8): [**chatbot/**](chatbot/README.md): 5 bước từ tạo app Meta, cài webhook, đăng ký sự kiện, trả lời bằng Claude, đến cách kiểm tra khi webhook im lặng.
 

@@ -421,9 +421,9 @@ test('website: các trang công khai, www → tên miền gốc, không lộ API
   }
   assert.equal((await siteGet('/khong-co')).status, 404);
   assert.equal((await siteGet('/chinh-sach/khong-co')).status, 404);
-  const www = await siteGet('/blog', 'www.doanhwork.com');
+  const www = await siteGet('/blog', 'www.trungsaucannxi.com');
   assert.equal(www.status, 301);
-  assert.equal(www.headers.location, 'https://doanhwork.com/blog');
+  assert.equal(www.headers.location, 'https://trungsaucannxi.com/blog');
   assert.equal((await siteGet('/privacy.html')).headers.location, '/chinh-sach/bao-mat');
   assert.equal((await siteGet('/dang-nhap')).status, 302);
   // API quản lý không chạy ở tên miền công khai

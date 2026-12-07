@@ -1,4 +1,4 @@
-// Xử lý đặt hàng công khai từ website (doanhwork.com):
+// Xử lý đặt hàng công khai từ website (trungsaucannxi.com):
 // - Chống spam (honeypot + giới hạn tần suất theo IP + chặn bấm đúp trong 2 phút)
 // - Kiểm tra Sổ đỏ (flag = 'bom') để tránh đơn phá
 // - Tự tính giá chuẩn phía server (ưu tiên giá sản phẩm, nếu để 0 thì lấy theo bảng giá trong Cài đặt)

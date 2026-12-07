@@ -43,8 +43,8 @@ Nhờ một người **không có vai trò gì trong app** (người nhà, bạn
 | **Không thấy tin** (tin của bạn ở 3.3 vẫn hiện) | App đang ở chế độ *Phát triển*: chỉ người có vai trò mới được nhận. Chuyển app sang **Chính thức** |
 
 Khi chuyển sang **Chính thức**, Meta hỏi 2 link (web đã có sẵn):
-- **URL chính sách quyền riêng tư**: `https://don.doanhwork.com/privacy.html`
-- **URL hướng dẫn xóa dữ liệu**: `https://don.doanhwork.com/privacy.html#xoa-du-lieu`
+- **URL chính sách quyền riêng tư**: `https://don.trungsaucannxi.com/privacy.html`
+- **URL hướng dẫn xóa dữ liệu**: `https://don.trungsaucannxi.com/privacy.html#xoa-du-lieu`
 
 Chuyển rồi mà vẫn không thấy tin khách thật → **Xét duyệt ứng dụng → Quyền và tính năng** → xin *Advanced access* cho `pages_messaging`. Lúc này Meta mới đòi **xác minh doanh nghiệp** (hộ kinh doanh dùng được) và video quay màn hình chatbot đang chạy. Nên làm Bước 4 trước để có cái mà quay.
 

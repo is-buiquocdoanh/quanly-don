@@ -27,7 +27,7 @@ Cài được trên **bao nhiêu máy cũng được** (ở nhà, ở công ty�
 ## 3. Nối extension với web
 
 1. Ở `chrome://extensions`, tìm **Bắt đơn Mess**, bấm **Chi tiết → Tùy chọn tiện ích**:
-   - Địa chỉ web: `https://don.doanhwork.com`
+   - Địa chỉ web: `https://don.trungsaucannxi.com`
    - Mã API: mã `ext_…` ở web → Cài đặt → Extension & bảo mật (bấm **Chép**)
 2. Bấm **Lưu & kiểm tra kết nối**, rồi **Cho phép** khi Chrome hỏi quyền. Phải thấy ✅.
 
@@ -57,7 +57,7 @@ Mặc định dùng model `claude-opus-5-5` (ước tính khoảng 200–300 đ�
 
 ## 6. Kho dùng trên điện thoại
 
-- Mở `https://don.doanhwork.com` và đăng nhập tài khoản kho.
+- Mở `https://don.trungsaucannxi.com` và đăng nhập tài khoản kho.
 - Bấm **Thêm vào màn hình chính** (Chrome: menu ⋮; Safari: nút Chia sẻ) để có icon như app.
 - Quy trình: tab **Chờ gửi** → copy thông tin sang app Viettel Post → nhập mã vận đơn và phí ship → **✓ Đã gửi**.
 

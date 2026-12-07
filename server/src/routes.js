@@ -303,7 +303,7 @@ add('DELETE', '/api/users/:id', 'admin', ({ params, user }) => {
   });
 });
 
-// ---------------------------------------------------------------- Website công khai (doanhwork.com)
+// ---------------------------------------------------------------- Website công khai (trungsaucannxi.com)
 
 add('GET', '/api/site', 'admin', () => ({ site: getSite(), policies: POLICIES }));
 add('PUT', '/api/site', 'admin', ({ body }) => ({ site: saveSite(body) }));

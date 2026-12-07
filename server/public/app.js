@@ -1132,10 +1132,10 @@ async function openCustomer(id, onDone) {
   $$('[data-open]', m.el).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); m.close(); openOrder(Number(a.dataset.open)); }));
 }
 
-// ================================================================ WEBSITE (doanhwork.com)
+// ================================================================ WEBSITE (trungsaucannxi.com)
 // Sửa nội dung website công khai: thông tin shop, sản phẩm, bài viết blog, chính sách.
 const webState = { tab: 'traffic' };
-// địa chỉ website công khai: don.doanhwork.com → doanhwork.com; chạy thử trên máy → site.localhost
+// địa chỉ website công khai: don.trungsaucannxi.com → trungsaucannxi.com; chạy thử trên máy → site.localhost
 const siteUrl = () => (/^(localhost|127\.)/.test(location.hostname)
   ? `${location.protocol}//site.localhost${location.port ? ':' + location.port : ''}`
   : `${location.protocol}//${location.hostname.replace(/^don\./, '')}`);

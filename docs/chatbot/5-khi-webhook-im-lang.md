@@ -19,7 +19,7 @@ Mẹo: bấm **Thử nghiệm** cạnh trường `messages` ở trang Webhooks c
 
 Chạy lệnh ở [Bước 2.2](2-cai-webhook.md#22-thử-url-trước-khi-dán-vào-meta). Phải ra `12345`.
 
-Xem thêm ở Meta: ô **URL gọi lại** đúng là `https://don.doanhwork.com/api/meta/webhook`, không còn link n8n hay ngrok cũ.
+Xem thêm ở Meta: ô **URL gọi lại** đúng là `https://don.trungsaucannxi.com/api/meta/webhook`, không còn link n8n hay ngrok cũ.
 
 ## 5.3. Đã đăng ký đúng Trang và đúng sự kiện chưa?
 
